@@ -41,3 +41,219 @@ body {
 }
 
 
+
+
+
+/* =========================
+   CARRUSEL
+========================= */
+
+.carousel {
+    position: relative;
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+/* Ocultar radios visualmente,
+   conservando acceso por teclado */
+
+.carousel input[type="radio"] {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+
+/* =========================
+   TARJETAS
+========================= */
+
+.slide {
+    display: none;
+    position: relative;
+
+    background: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-card);
+
+    padding: 2rem 3rem;
+    min-height: 200px;
+
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem;
+
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.slide img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    background: var(--color-icon);
+    border-radius: var(--radius-card);
+    padding: 1rem;
+}
+
+.slide-content {
+    text-align: center;
+    min-width: 0;
+}
+
+.slide h3 {
+    color: var(--color-gold);
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+.slide p {
+    color: var(--color-muted);
+    font-size: 0.9rem;
+}
+
+.slide small {
+    display: block;
+    color: var(--color-muted);
+    font-size: 0.7rem;
+    margin-top: 0.75rem;
+}
+
+
+/* =========================
+   MOSTRAR TARJETA ACTIVA
+========================= */
+
+.radio-1:checked ~ .slides .card-1,
+.radio-2:checked ~ .slides .card-2,
+.radio-3:checked ~ .slides .card-3,
+.radio-4:checked ~ .slides .card-4 {
+    display: flex;
+}
+
+
+/* =========================
+   FLECHAS
+========================= */
+
+.arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+    background: var(--color-fondo);
+    color: var(--color-text);
+
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+.prev {
+    left: 4px;
+}
+
+.next {
+    right: 4px;
+}
+
+.arrow:hover {
+    background: var(--color-accent);
+    color: var(--color-on-accent);
+}
+
+
+/* =========================
+   INDICADORES
+========================= */
+
+.dots {
+    display: flex;
+    justify-content: center;
+    gap: 4px;
+    margin-top: 1rem;
+}
+
+.dot {
+    width: 44px;
+    height: 44px;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+}
+
+.dot::before {
+    content: "";
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: var(--color-muted);
+    transition: background 0.3s;
+}
+
+/* Indicador activo */
+
+.radio-1:checked ~ .dots .dot-1::before,
+.radio-2:checked ~ .dots .dot-2::before,
+.radio-3:checked ~ .dots .dot-3::before,
+.radio-4:checked ~ .dots .dot-4::before {
+    background: var(--color-accent);
+}
+
+/* Accesibilidad por teclado */
+
+.radio-1:focus-visible ~ .dots .dot-1,
+.radio-2:focus-visible ~ .dots .dot-2,
+.radio-3:focus-visible ~ .dots .dot-3,
+.radio-4:focus-visible ~ .dots .dot-4 {
+    outline: 2px solid var(--color-accent);
+    border-radius: 50%;
+}
+
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+/* Tablet */
+
+@media (min-width: 768px) {
+
+    .slide {
+        flex-direction: row;
+        justify-content: flex-start;
+        padding: 2rem 4rem;
+    }
+
+    .slide-content {
+        text-align: left;
+    }
+
+}
+
+/* Escritorio */
+
+@media (min-width: 1024px) {
+
+    .slide {
+        gap: 2rem;
+    }
+
+    .slide img {
+        width: 120px;
+        height: 120px;
+        flex-shrink: 0;
+    }
+
+}

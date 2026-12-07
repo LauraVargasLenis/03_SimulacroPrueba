@@ -1,21 +1,41 @@
-@theme {
-    --color-bg: #0F1720;
-    --color-surface: #1A2535;
-    --color-footer: #131D2A;
-    --color-accent: #FFB347;
-    --color-text: #FFFFFF;
-    --color-muted: #94A3B8;
-    --color-on-accent: #0F1720;
-    --color-error: #FF6B6B;
+@import "tailwindcss";
 
-    --radius-pill: 999px;
-    --radius-card: 20px;
+@theme {
+    /* Backgrounds */
+    --color-fondo: #181C2D;
+    --color-hero: #151A26;
+    --color-section: #1F2535;
+    --color-surface: #2B3647;
+    --color-icon: #20283A;
+
+    /* Accent colors */
+    --color-accent: #E9A13C;
+    --color-gold: #D4B76A;
+    --color-accent-dark: #403725;
+
+    /* Text */
+    --color-text: #FFFFFF;
+    --color-muted: #A5ADBA;
+    --color-on-accent: #151A26;
+
+    /* Borders */
+    --color-border: #354052;
+
+    /* Border radius */
+    --radius-card: 12px;
+    --radius-button: 8px;
 
     --font-primary: 'Poppins', sans-serif;
 }
+
 
 body {
     background-color: var(--color-bg);
     color: var(--color-text);
     font-family: var(--font-primary);
+}
+
+.portada {
+    background-color: var(--color-bg);
+    color: var(--color-text);
 }

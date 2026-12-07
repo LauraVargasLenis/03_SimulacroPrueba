@@ -14,7 +14,7 @@
 
 <body class="bg-fondo">
 
-    <header class="bg-section flex justify-between">
+    <header class="bg-section flex justify-between sticky">
         <div class="flex align-items-center">
             <img src="img/search.svg" alt="busqueda" class="w-12 ">
             <p>Lex & Orden</p>
@@ -52,102 +52,120 @@
         </nav>
     </header>
 
-    <main class="p-30 justify-center">
-        <section id="portada" class="bg-hero grid grid-cols-1 lg:grid-cols-2 gap-2">
-            <div>
-                <span class="px-4 rounded-2xl bg-gold text-amber-700">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
-                <h1 class="mt-3 text-4xl font-bold">Defensa estratégica respaldada por evidencia real</h1>
-                <p class="mt-3 text-muted text-xs">Combinamos rigor jurídico, peritjae...</p>
+    <main class="justify-center">
+        <section id="portada" class="bg-hero">
+            <div class="px-20 py-5  grid grid-cols-1 lg:grid-cols-2 gap-2 mx-auto">
+                <div>
+                    <span class="px-4 rounded-2xl bg-gold text-amber-700">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
+                    <h1 class="mt-3 text-4xl font-bold">Defensa estratégica respaldada por evidencia real</h1>
+                    <p class="mt-3 text-muted text-xs">Combinamos rigor jurídico, peritjae...</p>
 
-                <div class="mt-4">
-                    <button type="button" class="bg-amber-500 rounded-xl p-2 text-bg">
-                        Solicitar consulta</button>
-                    <button type="button" class="border p-2 rounded-xl"> Ver áreas clave</button>
+                    <div class="mt-4">
+                        <button type="button" class="bg-amber-500 rounded-xl p-2 text-bg">
+                            Solicitar consulta</button>
+                        <button type="button" class="border p-2 rounded-xl"> Ver áreas clave</button>
+                    </div>
+                </div>
+
+
+                <div class="mt-4 bg-section rounded-4xl size-40 justify-center align-middle">
+                    <img src="./img/courthouse.png" alt="" class="w-24 justify-center align-middle">
+                    <p class="align-middle justify-center text-accent">Respaldo integral</p>
                 </div>
             </div>
 
-
-            <div class="mt-4 bg-section rounded-4xl size-40 justify-center align-middle">
-                <img src="./img/courthouse.png" alt="" class="w-24 justify-center align-middle">
-                <p class="align-middle justify-center text-accent">Respaldo integral</p>
-            </div>
         </section>
 
         <br>
 
         <section id="servicios" class="bg-bg mt-3">
-            <span class="px-4 rounded-2xl text-accent text-xs">ESPECIALIDADES</span>
-            <h2 class="mt-3 text-2xl font-bold">Áreas de Práctica y Peritaje</h2>
-            <p class="mt-2 text-muted text-xs">Cuatro pilares fundamentales</p>
+            <div class="p-20">
+                <span class="px-4 text-accent text-xs">ESPECIALIDADES</span>
+                <h2 class="mt-3 text-2xl font-bold">Áreas de Práctica y Peritaje</h2>
+                <p class="mt-2 text-muted text-xs">Cuatro pilares fundamentales</p>
 
-            <div class="grid grid-cols-1 md: grid-cols-2 lg:grid-cols-4">
-                <article class="col bg-section">
-                    <img src="img/courthouse.png" alt="" class="w-20">
-                    <h3>Litigio en tribunales</h3>
-                    <p>Representación técnica en audiencias, recursos de apelación y defensa constitucional</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                <div class="mt-3 grid grid-cols-1 md: grid-cols-2 lg:grid-cols-4 gap-5">
+                    <article class="col bg-section rounded-card p-3 space-y-3">
+                        <img src="img/courthouse.png" alt="" class="w-20">
+                        <h3 class="text-gold text-lg">Litigio en tribunales</h3>
+                        <p class="text-muted text-sm">Representación técnica en audiencias, recursos de apelación y
+                            defensa
+                            constitucional</p>
+                        <p class="text-muted text-xs">Fuente: <a href="https://www.flaticon.es/autores/hilmy-abiyyu-a"
+                                class="text-gold">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
 
-                <article>
-                    <img src="img/detective.png" alt="">
-                    <h3>Investigación Privada</h3>
-                    <p>Recolección lícita de pruebas, reconstrucción de hechos y análisis documental</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                    <article class="col bg-section rounded-card p-3 space-y-3">
+                        <img src="img/detective.png" alt="" class="w-20">
+                        <h3 class="text-gold text-lg">Investigación Privada</h3>
+                        <p class="text-muted text-sm">Recolección lícita de pruebas, reconstrucción de hechos y análisis
+                            documental</p>
+                        <p class="text-muted text-xs">Fuente: <a href="https://www.flaticon.es/autores/hilmy-abiyyu-a"
+                                class="text-gold">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
 
-                <article>
-                    <img src="img/policeman.png" alt="">
-                    <h3>Auditoría Policial</h3>
-                    <p>Revisión de cadenas de custodia, actas de detención y cumplimiento de protocolos</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                    <article class="col bg-section rounded-card p-3 space-y-3">
+                        <img src="img/policeman.png" alt="" class="w-20">
+                        <h3 class="text-gold text-lg">Auditoría Policial</h3>
+                        <p class="text-muted text-sm">Revisión de cadenas de custodia, actas de detención y cumplimiento
+                            de
+                            protocolos</p>
+                        <p class="text-muted text-xs">Fuente: <a href="https://www.flaticon.es/autores/hilmy-abiyyu-a"
+                                class="text-gold">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
 
-                <article>
-                    <img src="img/handcuffs.png" alt="">
-                    <h3>Defensa Penal Urgente</h3>
-                    <p>Asistencia inmediata ante detenciones, medidas cautelares y procesos penales</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                    <article class="col bg-section rounded-card p-3 space-y-3">
+                        <img src="img/handcuffs.png" alt="" class="w-20">
+                        <h3 class="text-gold text-lg">Defensa Penal Urgente</h3>
+                        <p class="text-muted text-sm">Asistencia inmediata ante detenciones, medidas cautelares y
+                            procesos
+                            penales</p>
+                        <p class="text-muted text-xs">Fuente: <a href="https://www.flaticon.es/autores/hilmy-abiyyu-a"
+                                class="text-gold">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
+                </div>
             </div>
-
         </section>
 
         <br>
 
-        <section id="galeria" class="">
-            <span>Recorrido Visual</span>
-            <h2>Nuestros Recursos en Acción</h2>
-            <p>Desliza entre los cuatro ejes operativos utilizando los controles del carrusel</p>
+        <section id="galeria" class="bg-section">
+            <div class="p-20">
+                <span class="px-4 text-accent text-xs">Recorrido Visual</span>
+                <h2 class="mt-3 text-2xl font-bold">Nuestros Recursos en Acción</h2>
+                <p class="mt-2 text-muted text-sm">Desliza entre los cuatro ejes operativos utilizando los controles del carrusel</p>
 
-            <div>
-                <article>
-                    <img src="img/courthouse.png" alt="">
-                    <h3>01. Sede Judicial</h3>
-                    <p>Estrategia procesal sólida ante juzgados y tribunales colegiados</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                <div>
+                    <article class="bg-surface shadow rounded-card p-3">
+                        <img src="img/courthouse.png" alt="" class="w-30">
+                        <h3 class="text-gold font-bold">01. Sede Judicial</h3>
+                        <p class="text-text text-sm">Estrategia procesal sólida ante juzgados y tribunales colegiados</p>
+                        <p class="text-muted text-xs">Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
 
-                <article>
-                    <img src="img/courthouse.png" alt="">
-                    <h3>02. Investigación de Campo</h3>
-                    <p>Verificación de testimonios, peritajes técnicos y análisis forense</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                    <article class="bg-surface shadow rounded-card p-3">
+                        <img src="img/courthouse.png" alt="" class="w-30">
+                        <h3 class="text-gold font-bold">02. Investigación de Campo</h3>
+                        <p class="text-text text-sm">Verificación de testimonios, peritajes técnicos y análisis forense</p>
+                        <p class="text-muted text-xs">Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
 
-                <article>
-                    <img src="img/courthouse.png" alt="">
-                    <h3>03. Control de Procedimientos</h3>
-                    <p>Evaluación estricta de la legalidad en actuaciones e informes policialese</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                    <article class="bg-surface shadow rounded-card p-3">
+                        <img src="img/courthouse.png" alt="" class="w-30">
+                        <h3 class="text-gold font-bold">03. Control de Procedimientos</h3>
+                        <p class="text-text text-sm">Evaluación estricta de la legalidad en actuaciones e informes policialese</p>
+                        <p class="text-muted text-xs">Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
 
-                <article>
-                    <img src="img/courthouse.png" alt="">
-                    <h3>04. Garantías y Debido Proceso</h3>
-                    <p>Protección efectiva de derechos fundamentales desde el primer minuto</p>
-                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-                </article>
+                    <article class="bg-surface shadow rounded-card p-3" >
+                        <img src="img/courthouse.png" alt="" class="w-30">
+                        <h3 class="text-gold font-bold">04. Garantías y Debido Proceso</h3>
+                        <p class="text-text text-sm">Protección efectiva de derechos fundamentales desde el primer minuto</p>
+                        <p class="text-muted text-xs">Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                    </article>
+                </div>
             </div>
+
         </section>
 
         <br>

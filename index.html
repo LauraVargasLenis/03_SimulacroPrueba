@@ -8,255 +8,286 @@
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="./src/input.css">
+    <link rel="stylesheet" href="./src/output.css">
+
 </head>
 
 <body class="bg-fondo">
 
-    <header>
-        <img src="img/search.svg" alt="busqueda" class="w-12">
-        <p>Lex & Orden</p>
-        <nav>
-            <ul>
-                <li>Servicios</li>
-                <li>Galeria</li>
-                <li>Proceso</li>
-                <li>Reseñas</li>
-                <li>Contacto</li>
+    <header class="bg-section flex justify-between">
+        <div class="flex align-items-center">
+            <img src="img/search.svg" alt="busqueda" class="w-12 ">
+            <p>Lex & Orden</p>
+        </div>
+
+        <details class="lg:hidden">
+            <summary class="flex justify-center items-center
+                            ml-auto w-11 h-11 cursor-pointer
+                            list-none border border-border
+                            rounded-lg">
+                <span aria-hidden="true" class="text-2xl">☰</span>
+                <span class="sr-only">Menú de navegación</span>
+            </summary>
+
+            <nav aria-label="Navegación móvil">
+                <ul class="flex flex-col gap-2 mt-5 text-muted">
+                    <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                    <li><a href="#galeria" class="nav-link">Galería</a></li>
+                    <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                    <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+                    <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                </ul>
+            </nav>
+        </details>
+
+
+        <nav aria-label="Navegación principal" class="hidden lg:block">
+            <ul class="flex items-center gap-6 text-muted ">
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                <li><a href="#resenas" class="nav-link">Reseñas</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
             </ul>
         </nav>
     </header>
 
-    <section id="portada" class="portada">
-        <span>ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
-        <h1>Defensa estratégica respaldada por evidencia real</h1>
-        <p>Combinamos rigor jurídico, peritjae...</p>
+    <main class="p-30 justify-center">
+        <section id="portada" class="bg-hero grid grid-cols-1 lg:grid-cols-2 gap-2">
+            <div>
+                <span class="px-4 rounded-2xl bg-gold text-amber-700">ASESORIA PENAL & INVESTIGACIÓN PRIVADA</span>
+                <h1 class="mt-3 text-4xl font-bold">Defensa estratégica respaldada por evidencia real</h1>
+                <p class="mt-3 text-muted text-xs">Combinamos rigor jurídico, peritjae...</p>
 
-        <div>
-            <button type="button">Solicitar consulta</button>
-            <button type="button"> Ver áreas clave</button>
-        </div>
+                <div class="mt-4">
+                    <button type="button" class="bg-amber-500 rounded-xl p-2 text-bg">
+                        Solicitar consulta</button>
+                    <button type="button" class="border p-2 rounded-xl"> Ver áreas clave</button>
+                </div>
+            </div>
 
-        <div>
-            <img src="./img/courthouse.png" alt="">
-            <p>Respaldo integral</p>
-        </div>
-    </section>
 
-    <br>
+            <div class="mt-4 bg-section rounded-4xl size-40 justify-center align-middle">
+                <img src="./img/courthouse.png" alt="" class="w-24 justify-center align-middle">
+                <p class="align-middle justify-center text-accent">Respaldo integral</p>
+            </div>
+        </section>
 
-    <section id="servicios">
-        <span>ESPECIALIDADES</span>
-        <h2>Áreas de Práctica y Peritaje</h2>
-        <p>Cuatro pilares fundamentales</p>
+        <br>
 
-        <div class="conteiner">
-            <article>
-                <img src="img/courthouse.png" alt="">
-                <h3>Litigio en tribunales</h3>
-                <p>Representación técnica en audiencias, recursos de apelación y defensa constitucional</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
+        <section id="servicios" class="bg-bg mt-3">
+            <span class="px-4 rounded-2xl text-accent text-xs">ESPECIALIDADES</span>
+            <h2 class="mt-3 text-2xl font-bold">Áreas de Práctica y Peritaje</h2>
+            <p class="mt-2 text-muted text-xs">Cuatro pilares fundamentales</p>
 
-            <article>
-                <img src="img/detective.png" alt="">
-                <h3>Investigación Privada</h3>
-                <p>Recolección lícita de pruebas, reconstrucción de hechos y análisis documental</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
+            <div class="grid grid-cols-1 md: grid-cols-2 lg:grid-cols-4">
+                <article class="col bg-section">
+                    <img src="img/courthouse.png" alt="" class="w-20">
+                    <h3>Litigio en tribunales</h3>
+                    <p>Representación técnica en audiencias, recursos de apelación y defensa constitucional</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
 
-            <article>
-                <img src="img/policeman.png" alt="">
-                <h3>Auditoría Policial</h3>
-                <p>Revisión de cadenas de custodia, actas de detención y cumplimiento de protocolos</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
+                <article>
+                    <img src="img/detective.png" alt="">
+                    <h3>Investigación Privada</h3>
+                    <p>Recolección lícita de pruebas, reconstrucción de hechos y análisis documental</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
 
-            <article>
-                <img src="img/handcuffs.png" alt="">
-                <h3>Defensa Penal Urgente</h3>
-                <p>Asistencia inmediata ante detenciones, medidas cautelares y procesos penales</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
-        </div>
+                <article>
+                    <img src="img/policeman.png" alt="">
+                    <h3>Auditoría Policial</h3>
+                    <p>Revisión de cadenas de custodia, actas de detención y cumplimiento de protocolos</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
 
-    </section>
+                <article>
+                    <img src="img/handcuffs.png" alt="">
+                    <h3>Defensa Penal Urgente</h3>
+                    <p>Asistencia inmediata ante detenciones, medidas cautelares y procesos penales</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
+            </div>
 
-    <br>
+        </section>
 
-    <section id="galeria" class="">
-        <span>Recorrido Visual</span>
-        <h2>Nuestros Recursos en Acción</h2>
-        <p>Desliza entre los cuatro ejes operativos utilizando los controles del carrusel</p>
+        <br>
 
-        <div>
-            <article>
-                <img src="img/courthouse.png" alt="">
-                <h3>01. Sede Judicial</h3>
-                <p>Estrategia procesal sólida ante juzgados y tribunales colegiados</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
+        <section id="galeria" class="">
+            <span>Recorrido Visual</span>
+            <h2>Nuestros Recursos en Acción</h2>
+            <p>Desliza entre los cuatro ejes operativos utilizando los controles del carrusel</p>
 
-            <article>
-                <img src="img/courthouse.png" alt="">
-                <h3>02. Investigación de Campo</h3>
-                <p>Verificación de testimonios, peritajes técnicos y análisis forense</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
+            <div>
+                <article>
+                    <img src="img/courthouse.png" alt="">
+                    <h3>01. Sede Judicial</h3>
+                    <p>Estrategia procesal sólida ante juzgados y tribunales colegiados</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
 
-            <article>
-                <img src="img/courthouse.png" alt="">
-                <h3>03. Control de Procedimientos</h3>
-                <p>Evaluación estricta de la legalidad en actuaciones e informes policialese</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
+                <article>
+                    <img src="img/courthouse.png" alt="">
+                    <h3>02. Investigación de Campo</h3>
+                    <p>Verificación de testimonios, peritajes técnicos y análisis forense</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
 
-            <article>
-                <img src="img/courthouse.png" alt="">
-                <h3>04. Garantías y Debido Proceso</h3>
-                <p>Protección efectiva de derechos fundamentales desde el primer minuto</p>
-                <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
-            </article>
-        </div>
-    </section>
+                <article>
+                    <img src="img/courthouse.png" alt="">
+                    <h3>03. Control de Procedimientos</h3>
+                    <p>Evaluación estricta de la legalidad en actuaciones e informes policialese</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
 
-    <br>
+                <article>
+                    <img src="img/courthouse.png" alt="">
+                    <h3>04. Garantías y Debido Proceso</h3>
+                    <p>Protección efectiva de derechos fundamentales desde el primer minuto</p>
+                    <p>Fuente: <a href="">Flaticon — Hilmy Abiyyu A</a></p>
+                </article>
+            </div>
+        </section>
 
-    <section id="proceso">
-        <span>METODOLOGÍA</span>
-        <h2>¿Cómo abordamos cada caso?</h2>
-        <p>Un flujo transparente diseñado para responder con rapidez y precisión técnica</p>
+        <br>
 
-        <div>
-            <article>
-                <h3>01</h3>
-                <h4>Diagnóstico Inicial</h4>
-                <p>Evaluamos la carpeta de investigación, antecedentes y riesgos procesales inmediatos</p>
-                <p>Fuente: <a href="">Protocolo Interno Lex & Orden</a></p>
-            </article>
+        <section id="proceso">
+            <span>METODOLOGÍA</span>
+            <h2>¿Cómo abordamos cada caso?</h2>
+            <p>Un flujo transparente diseñado para responder con rapidez y precisión técnica</p>
 
-            <article>
-                <h3>02</h3>
-                <h4>Recopilación Probatorial</h4>
-                <p>Evaluamos la carpeta de investigación, antecedentes y riesgos procesales inmediatos</p>
-                <p>Fuente: <a href="">Protocolo Interno Lex & Orden</a></p>
-            </article>
+            <div>
+                <article>
+                    <h3>01</h3>
+                    <h4>Diagnóstico Inicial</h4>
+                    <p>Evaluamos la carpeta de investigación, antecedentes y riesgos procesales inmediatos</p>
+                    <p>Fuente: <a href="">Protocolo Interno Lex & Orden</a></p>
+                </article>
 
-            <article>
-                <h3>03</h3>
-                <h4>Defensa en Audiencia</h4>
-                <p>Evaluamos la carpeta de investigación, antecedentes y riesgos procesales inmediatos</p>
-                <p>Fuente: <a href="">Protocolo Interno Lex & Orden</a></p>
-            </article>
-        </div>
-    </section>
+                <article>
+                    <h3>02</h3>
+                    <h4>Recopilación Probatorial</h4>
+                    <p>Evaluamos la carpeta de investigación, antecedentes y riesgos procesales inmediatos</p>
+                    <p>Fuente: <a href="">Protocolo Interno Lex & Orden</a></p>
+                </article>
 
-    <br>
+                <article>
+                    <h3>03</h3>
+                    <h4>Defensa en Audiencia</h4>
+                    <p>Evaluamos la carpeta de investigación, antecedentes y riesgos procesales inmediatos</p>
+                    <p>Fuente: <a href="">Protocolo Interno Lex & Orden</a></p>
+                </article>
+            </div>
+        </section>
 
-    <section id="reseñas">
-        <span>RECOMENDACIONES</span>
-        <h2>Lo que dicen nuestros clientes</h2>
-        <p>Testimonios continuos sobre nuestra atención jurídica y rigor investigativo</p>
+        <br>
 
-        <div>
-            <article>
-                <span>★★★★★</span>
-                <p>"Su auditoría policial detectó inconsistencias clave en el acta y
-                    logramos el sobreseimiento en la primera audiencia."</p>
+        <section id="reseñas">
+            <span>RECOMENDACIONES</span>
+            <h2>Lo que dicen nuestros clientes</h2>
+            <p>Testimonios continuos sobre nuestra atención jurídica y rigor investigativo</p>
 
-                <div>
-                    <img src="img/user.svg" alt="">
+            <div>
+                <article>
+                    <span>★★★★★</span>
+                    <p>"Su auditoría policial detectó inconsistencias clave en el acta y
+                        logramos el sobreseimiento en la primera audiencia."</p>
+
                     <div>
-                        <p>Carlos Mendoza — Defensa Penal</p>
+                        <img src="img/user.svg" alt="">
+                        <div>
+                            <p>Carlos Mendoza — Defensa Penal</p>
+                        </div>
+                        <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
                     </div>
-                    <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
-                </div>
-            </article>
+                </article>
 
-            <article>
-                <span>★★★★★</span>
-                <p>"Atención inmediata a medianoche y acompañamiento
-                    claro en todo momento. Transmiten muchísima seguridad."</p>
+                <article>
+                    <span>★★★★★</span>
+                    <p>"Atención inmediata a medianoche y acompañamiento
+                        claro en todo momento. Transmiten muchísima seguridad."</p>
 
-                <div>
-                    <img src="img/user.svg" alt="">
                     <div>
-                        <p>Laura Jiménez — Asesoría Urgente</p>
+                        <img src="img/user.svg" alt="">
+                        <div>
+                            <p>Laura Jiménez — Asesoría Urgente</p>
+                        </div>
+                        <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
                     </div>
-                    <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
-                </div>
-            </article>
+                </article>
 
-            <article>
-                <span>★★★★★</span>
-                <p>"El informe de investigación privada fue
-                    determinante para respaldar nuestra postura ante el tribunal."</p>
+                <article>
+                    <span>★★★★★</span>
+                    <p>"El informe de investigación privada fue
+                        determinante para respaldar nuestra postura ante el tribunal."</p>
+
+                    <div>
+                        <img src="img/user.svg" alt="">
+                        <p>Roberto Paredes — Litigio Corporativo</p>
+                        <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
+                    </div>
+                </article>
+
+                <article>
+                    <span>★★★★★</span>
+                    <p>"Profesionalismo impecable, explican cada paso sin
+                        tecnicismos innecesarios y cumplen cada plazo."</p>
+
+                    <div>
+                        <img src="img/user.svg" alt="">
+                        <p>Valeria Soto — Defensa Constitucional</p>
+                        <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <br>
+
+        <section id="contacto">
+            <div>
+                <span>CONTACTO DIRECTO</span>
+                <h2>Agenda una evaluación confidencial</h2>
+                <p>Cuéntanos brevemente tu situación. Nuestro equipo responderá con
+                    absoluta reserva y orientación inicial.</p>
 
                 <div>
                     <img src="img/user.svg" alt="">
-                    <p>Roberto Paredes — Litigio Corporativo</p>
-                    <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
+                    <p>Atención personalizada 24/7</p>
                 </div>
-            </article>
-
-            <article>
-                <span>★★★★★</span>
-                <p>"Profesionalismo impecable, explican cada paso sin
-                    tecnicismos innecesarios y cumplen cada plazo."</p>
-
                 <div>
-                    <img src="img/user.svg" alt="">
-                    <p>Valeria Soto — Defensa Constitucional</p>
-                    <p>Fuente: <a href="">Reseña verificada de cliente — Lex & Orden</a></p>
+                    <img src="img/envelope.svg" alt="">
+                    <a href="">contacto@lexyorden.ejemplo</a>
                 </div>
-            </article>
-        </div>
-    </section>
-
-    <br>
-
-    <section id="contacto">
-        <div>
-            <span>CONTACTO DIRECTO</span>
-            <h2>Agenda una evaluación confidencial</h2>
-            <p>Cuéntanos brevemente tu situación. Nuestro equipo responderá con
-                absoluta reserva y orientación inicial.</p>
+                <div>
+                    <img src="img/whatsapp.svg" alt="">
+                    <a href="+52 55 0000 0000">+52 55 0000 0000</a>
+                </div>
+            </div>
 
             <div>
-                <img src="img/user.svg" alt="">
-                <p>Atención personalizada 24/7</p>
+                <form action="">
+                    <div>
+                        <label for="name">Nombre completo</label>
+                        <input type="text" name="name" id="name">
+                    </div>
+
+                    <div>
+                        <label for="correo">Correo electrónico</label>
+                        <input type="text" name="correo" id="correo">
+                    </div>
+
+                    <div>
+                        <label for="resumen">Resumen del caso</label>
+                        <input type="text" name="resumen" id="resumen">
+                    </div>
+
+                    <button type="button">Enviar consulta</button>
+                </form>
             </div>
-            <div>
-                <img src="img/envelope.svg" alt="">
-                <a href="">contacto@lexyorden.ejemplo</a>
-            </div>
-            <div>
-                <img src="img/whatsapp.svg" alt="">
-                <a href="+52 55 0000 0000">+52 55 0000 0000</a>
-            </div>
-        </div>
-
-        <div>
-            <form action="">
-                <div>
-                    <label for="name">Nombre completo</label>
-                    <input type="text" name="name" id="name">
-                </div>
-
-                <div>
-                    <label for="correo">Correo electrónico</label>
-                    <input type="text" name="correo" id="correo">
-                </div>
-
-                <div>
-                    <label for="resumen">Resumen del caso</label>
-                    <input type="text" name="resumen" id="resumen">
-                </div>
-
-                <button type="button">Enviar consulta</button>
-            </form>
-        </div>
-    </section>
+        </section>
+    </main>
 
     <br>
 

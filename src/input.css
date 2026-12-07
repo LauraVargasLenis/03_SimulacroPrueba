@@ -2,7 +2,7 @@
 
 @theme {
     /* Backgrounds */
-    --color-fondo: #181C2D;
+    --color-bg: #181C2D;
     --color-hero: #151A26;
     --color-section: #1F2535;
     --color-surface: #2B3647;
@@ -39,3 +39,9 @@ body {
     background-color: var(--color-bg);
     color: var(--color-text);
 }
+
+
+h1 {
+    text-size: -2xl
+}
+
